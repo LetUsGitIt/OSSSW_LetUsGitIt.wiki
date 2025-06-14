@@ -1,1 +1,1 @@
-![](https://www.erdcloud.com/d/PC8pteqLZTo9jkTPb)
+[ERD 보기](https://www.erdcloud.com/d/PC8pteqLZTo9jkTPb)
