@@ -98,4 +98,4 @@ Welcome to the OSSSW_LetUsGitIt wiki!
 ### 👨‍💻 기여 관련
 - [코드 컨벤션](코드-컨벤션)
 - [커밋 메시지 규칙](커밋-규칙)
-- [CONTRIBUTING.md](https://github.com/USER/REPO/blob/main/CONTRIBUTING.md)
+- [CONTRIBUTING.md](./CONTRIBUTING.md)
