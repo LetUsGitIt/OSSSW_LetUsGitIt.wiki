@@ -18,6 +18,7 @@ Welcome to the OSSSW_LetUsGitIt wiki!
 - [API 문서](API-문서)
 
 **클러스터링**
+- [키워드 품질 평가 스크립트](키워드-품질-평가)
 - [Redis 캐시 적용](Redis-캐시-적용)
 
 **트렌드**
