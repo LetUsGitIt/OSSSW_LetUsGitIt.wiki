@@ -74,7 +74,7 @@ Welcome to the OSSSW_LetUsGitIt wiki!
 - [RSS 크롤러](RSS-크롤러)
 
 **클러스터링**
-- [클러스터](클러스터)
+- [클러스터링](클러스터링)
 - [키워드 품질 평가 스크립트](키워드-품질-평가)
 - [Redis 캐시 적용](Redis-캐시-적용)
 
