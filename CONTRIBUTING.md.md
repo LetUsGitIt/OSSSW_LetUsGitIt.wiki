@@ -4,21 +4,6 @@ OSSSW\_LetUsGitIt 프로젝트에 기여해 주셔서 감사합니다! 버그 �
 
 ---
 
-## 목차
-
-1. [[시작하기](https://chatgpt.com/g/g-p-682c78cf0a9881918975d859af806b39-timpeurojegteu-opeunsoseu/c/684e79de-2ae0-8010-816f-402f8b745405?model=o4-mini#%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)](#시작하기)
-2. [[행동 강령](https://chatgpt.com/g/g-p-682c78cf0a9881918975d859af806b39-timpeurojegteu-opeunsoseu/c/684e79de-2ae0-8010-816f-402f8b745405?model=o4-mini#%ED%96%89%EB%8F%99-%EA%B0%95%EB%A0%B9)](#행동-강령)
-3. [[변경 사항 제출 방법](https://chatgpt.com/g/g-p-682c78cf0a9881918975d859af806b39-timpeurojegteu-opeunsoseu/c/684e79de-2ae0-8010-816f-402f8b745405?model=o4-mini#%EB%B3%80%EA%B2%BD-%EC%82%AC%ED%95%AD-%EC%A0%9C%EC%B6%9C-%EB%B0%A9%EB%B2%95)](#변경-사항-제출-방법)
-4. [[개발 워크플로우](https://chatgpt.com/g/g-p-682c78cf0a9881918975d859af806b39-timpeurojegteu-opeunsoseu/c/684e79de-2ae0-8010-816f-402f8b745405?model=o4-mini#%EA%B0%9C%EB%B0%9C-%EC%9B%8C%ED%81%AC%ED%94%8C%EB%A1%9C%EC%9A%B0)](#개발-워크플로우)
-5. [[코딩 표준](https://chatgpt.com/g/g-p-682c78cf0a9881918975d859af806b39-timpeurojegteu-opeunsoseu/c/684e79de-2ae0-8010-816f-402f8b745405?model=o4-mini#%EC%BD%94%EB%94%A9-%ED%91%9C%EC%A4%80)](#코딩-표준)
-6. [[이슈 보고](https://chatgpt.com/g/g-p-682c78cf0a9881918975d859af806b39-timpeurojegteu-opeunsoseu/c/684e79de-2ae0-8010-816f-402f8b745405?model=o4-mini#%EC%9D%B4%EC%8A%88-%EB%B3%B4%EA%B3%A0)](#이슈-보고)
-7. [[기능 요청](https://chatgpt.com/g/g-p-682c78cf0a9881918975d859af806b39-timpeurojegteu-opeunsoseu/c/684e79de-2ae0-8010-816f-402f8b745405?model=o4-mini#%EA%B8%B0%EB%8A%A5-%EC%9A%94%EC%B2%AD)](#기능-요청)
-
-8. [[문서화](https://chatgpt.com/g/g-p-682c78cf0a9881918975d859af806b39-timpeurojegteu-opeunsoseu/c/684e79de-2ae0-8010-816f-402f8b745405?model=o4-mini#%EB%AC%B8%EC%84%9C%ED%99%94)](#문서화)
-9. [[라이선스](https://chatgpt.com/g/g-p-682c78cf0a9881918975d859af806b39-timpeurojegteu-opeunsoseu/c/684e79de-2ae0-8010-816f-402f8b745405?model=o4-mini#%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4)](#라이선스)
-
----
-
 ## 시작하기
 
 1. 저장소를 포크합니다: `https://github.com/jihuuuu/OSSSW_LetUsGitIt`
