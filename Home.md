@@ -65,7 +65,7 @@ Welcome to the OSSSW_LetUsGitIt wiki!
 - [ERD 설계 보기](ERD)
 - [개발 가이드](개발-가이드)
 - [API 문서](API-문서)
-- [프로젝트 구조](프로젝트-구조)
+- [디렉토리 구조](디렉토리-구조)
 
 
 ### 🔧 기능 구현 정리
