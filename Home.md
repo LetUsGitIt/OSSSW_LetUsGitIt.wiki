@@ -94,8 +94,8 @@ Welcome to the OSSSW_LetUsGitIt wiki!
 - [노트 기능 정리](노트-기능)
 - [스크랩 기능 정리](스크랩-기능)
 
-**로그인**
-- JWT
+**회원가입 및 로그인**
+- [JWT](JWT)
 
 
 
