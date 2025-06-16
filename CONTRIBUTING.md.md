@@ -32,10 +32,6 @@ OSSSW\_LetUsGitIt 프로젝트에 기여해 주셔서 감사합니다! 버그 �
    npm install
    ```
 
-## 행동 강령
-
-프로젝트에 참여하는 모든 분은 [행동 강령(CODE\_OF\_CONDUCT.md)](https://github.com/jihuuuu/OSSSW_LetUsGitIt/blob/main/CODE_OF_CONDUCT.md)를 준수해주세요.
-
 ## 변경 사항 제출 방법
 
 1. 기능별 브랜치에서 작업하세요.
